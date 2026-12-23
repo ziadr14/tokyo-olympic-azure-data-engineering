@@ -26,6 +26,3 @@ notebooks/       PySpark notebook
 adf/             Data Factory pipeline export
 images/          architecture diagram and screenshots
 ```
-
-## Credits
-Based on the Tokyo Olympic Azure project tutorial by Darshil Parmar, with my own data quality checks and analytics.
