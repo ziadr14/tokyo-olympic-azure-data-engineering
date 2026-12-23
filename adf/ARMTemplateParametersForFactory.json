@@ -1,0 +1,42 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "factoryName": {
+            "value": "tokyo-olympic-fa12"
+        },
+        "AzureDataLakeStorage1_accountKey": {
+            "value": ""
+        },
+        "AzureDataLakeStorage2_accountKey": {
+            "value": ""
+        },
+        "AzureDataLakeStorage1_properties_typeProperties_url": {
+            "value": "https://divvydata262.dfs.core.windows.net/"
+        },
+        "AzureDataLakeStorage2_properties_typeProperties_url": {
+            "value": "https://divvydata262.dfs.core.windows.net/"
+        },
+        "AthletesHTTP_properties_typeProperties_url": {
+            "value": "https://raw.githubusercontent.com/darshilparmar/tokyo-olympic-azure-data-engineering-project/a1a38a806c701abbb73f06032746f43b7ba3984c/data/Athletes.csv"
+        },
+        "CoachesHTTP_properties_typeProperties_url": {
+            "value": "https://raw.githubusercontent.com/darshilparmar/tokyo-olympic-azure-data-engineering-project/a1a38a806c701abbb73f06032746f43b7ba3984c/data/Coaches.csv"
+        },
+        "EntriesGenderHTTP_properties_typeProperties_url": {
+            "value": "https://raw.githubusercontent.com/darshilparmar/tokyo-olympic-azure-data-engineering-project/a1a38a806c701abbb73f06032746f43b7ba3984c/data/EntriesGender.csv"
+        },
+        "HttpServer1_properties_typeProperties_url": {
+            "value": "https://github.com/darshilparmar/tokyo-olympic-azure-data-engineering-project/blob/a1a38a806c701abbb73f06032746f43b7ba3984c/data/Athletes.csv"
+        },
+        "HttpServer2_properties_typeProperties_url": {
+            "value": "https://raw.githubusercontent.com/darshilparmar/tokyo-olympic-azure-data-engineering-project/a1a38a806c701abbb73f06032746f43b7ba3984c/data/Coaches.csv"
+        },
+        "MedalsHTTP_properties_typeProperties_url": {
+            "value": "https://raw.githubusercontent.com/darshilparmar/tokyo-olympic-azure-data-engineering-project/a1a38a806c701abbb73f06032746f43b7ba3984c/data/Medals.csv"
+        },
+        "TeamsHTTP_properties_typeProperties_url": {
+            "value": "https://raw.githubusercontent.com/darshilparmar/tokyo-olympic-azure-data-engineering-project/a1a38a806c701abbb73f06032746f43b7ba3984c/data/Teams.csv"
+        }
+    }
+}
